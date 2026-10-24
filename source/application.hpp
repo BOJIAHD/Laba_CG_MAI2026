@@ -1,12 +1,12 @@
 #pragma once
- 
+
 #include "graphics_internal.hpp"
 
 struct GLFWwindow;
 
 namespace application {
 
-	bool initialize();
+	bool initialize(GLFWwindow* window);
 	void shutdown();
 
 	void update(double time);
